@@ -9,5 +9,5 @@ Planned group meeting c:
 
 Plan to Accomplish over next week:
 Richard: Work on UML Diagram
-Darian: Glossary, assist with backlog
+Darian: UI mock up
 Sanae: Work on Backlog
