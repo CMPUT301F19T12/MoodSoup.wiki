@@ -11,3 +11,4 @@ Plan to Accomplish over next week:
 Richard: Work on UML Diagram
 Darian: UI mock up
 Sanae: Work on Backlog
+Belton: work on Glossary and Information Sources
