@@ -4,5 +4,5 @@ Richard Qin
 Darian Chen
 Sanae Mayer
 Belton He
-Atilla 
-Peter
+Atilla Ackbay
+Peter Spiers
