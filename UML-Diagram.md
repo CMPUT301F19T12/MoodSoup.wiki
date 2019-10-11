@@ -1,1 +1,1 @@
-![UML Diagram](https://imgur.com/a/dJXopAo)
+![UML Diagram](https://i.imgur.com/7qNUdOb.png)
