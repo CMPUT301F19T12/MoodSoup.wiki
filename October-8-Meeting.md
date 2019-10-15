@@ -13,3 +13,4 @@ Darian: UI mock up
 Sanae: Work on Backlog
 Belton: work on Glossary and Information Sources
 atilla: Work on Backlog + work together with other members
+Peter: Storyboard and UI mockup
