@@ -1,1 +1,0 @@
-atilla: work on backlog, work with others on their part if they are available
