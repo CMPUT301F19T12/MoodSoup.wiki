@@ -5,7 +5,7 @@ Peter:
     Done:
         UI Mockup and Storyboard
     TODO:
-        Main Page
+        Searching for users
         Test Cases
 
 Atilla:
@@ -13,36 +13,41 @@ Atilla:
     Done:
         User Story Backlog
     TODO:
-        Login
-        Registration
+        Profiles
 
 Belton:
 
     Done:
         Glossary
     TODO:
-        Following & Followers
+        Profiles
 
 Sanae:
 
     Done:
         User story backlog
     TODO:
-        Following & Followers
+        Start Main Page
+        New mood events
 
 Darian:
 
     Done:
         UI Mockup and Storyboard
     TODO:
-        Profile & add mood
+        Login
+        Registration
+        User classes
+        event classes
 
 Richard:
 
     Done:
         UML Diagram
     TODO:
-        Profile & add mood
-        User and event classes
+        Login
+        Registration
+        User classes
+        event classes
 
 Henry is not MIA
