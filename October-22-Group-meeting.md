@@ -28,7 +28,7 @@ Sanae:
         User story backlog
     TODO:
         Start Main Page
-        New mood events
+        New moods
 
 Darian:
 
@@ -38,7 +38,7 @@ Darian:
         Login
         Registration
         User classes
-        event classes
+        Mood classes
 
 Richard:
 
@@ -48,6 +48,6 @@ Richard:
         Login
         Registration
         User classes
-        event classes
+        Mood classes
 
 Henry is not MIA
