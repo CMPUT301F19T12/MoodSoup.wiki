@@ -4,6 +4,10 @@
 
 
 ![](https://www.pastepic.xyz/images/2019/11/08/Loginaddfd5ae8b6e153e.png)
+![](https://www.pastepic.xyz/images/2019/11/08/Register977f2abb1c6a958f.png)
+![](https://www.pastepic.xyz/images/2019/11/08/Main67a2b30e439d1f9a.png)
+
+
 
 
 
