@@ -1,13 +1,13 @@
 # UI Mockups
-## Version: 1.0
-## Last Updated: 2019-10-17
+## Version: 2.0
+## Last Updated: 2019-11-29
 
-![](https://i.ibb.co/MnMv382/1-1-main.png)
-![](https://i.ibb.co/M96rDSC/2-1-self-profile.png)
-![](https://i.ibb.co/Q8xJwDT/3-1-new-event.png)
-![](https://i.ibb.co/fdMCLgV/4-1-login.png)
-![](https://i.ibb.co/MBsWR6z/5-1-followers.png)
-![](https://i.ibb.co/jR50j6p/6-1-following.png)
-![](https://i.ibb.co/R3Sskrw/7-1-event.png)
-![](https://i.ibb.co/202bKfv/8-1-map.png)
-![](https://i.ibb.co/mHgR8jG/9-1-register.png)
+![](https://i.imgur.com/YhBaQJO.png)
+![](https://i.imgur.com/7tbmZsW.png)
+![](https://i.imgur.com/a2Djxck.png)
+![](https://i.imgur.com/lVNI8wj.png)
+![](https://i.imgur.com/reI6val.png)
+![](https://i.imgur.com/Vqgo2UN.png)
+![](https://i.imgur.com/cxpvxpg.png)
+![](https://i.imgur.com/OQQgRKj.png)
+![](https://i.imgur.com/CVB59y6.png)
