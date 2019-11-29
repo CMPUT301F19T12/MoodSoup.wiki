@@ -1,11 +1,11 @@
-**Competitive Products: **
+<b>Competitive Products: </b>
 
 FaceBook like the feature that allows user to express their emotion on a post, but main purpose for expressing emotions. 
 - Mood is like a tweet or post on Facebook, which tracks your social media presence, mood is shown as an emoticon which the user can add details attached alongside. 
 - Also very similar to Instagram with the ability to follow your friends 
 - Geolocation and maps is a function that can be visibly seen on Snapchat and Instagram showing where the user sent their latest moods 
 
-**Glossary: **
+<b>Glossary: </b>
 - Emoticon: different types of emotions available that express user's current mood. 
 
 - Follow: To have been granted permission by a user (after requesting), to access their Mood History. 
@@ -26,6 +26,6 @@ FaceBook like the feature that allows user to express their emotion on a post, b
 
 - Participants: Students or staff that attend the university. 
 
-**Resource: **
-	Map/location feature help: https://developers.google.com/maps/documentation/android-sdk/start \
-	Following/Follower function: Very similar to the following and follower function on instagram 
+<b>Resource: </b>\
+- Map/location feature help: https://developers.google.com/maps/documentation/android-sdk/start
+- Following/Follower function: Very similar to the following and follower function on instagram 
