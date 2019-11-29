@@ -5,18 +5,19 @@ Competitive Products: FaceBook like the feature that allows user to express thei
 		      - Also very similar to Instagram with the ability to follow your friends \
 		      - Geolocation and maps is a function that can be visibly seen on Snapchat and Instagram showing where the user sent their latest moods \
 
-Glossary: \
-	emoticon: different types of emotions available that express user's current mood. \
+Glossary: 
 
-	Geolocation: Being able to see the location of where the mood event happened. \
+	**Emoticon**: different types of emotions available that express user's current mood. \
 
-	mood event: A post or event that displays the user's emotions, using emoticons 
+	**Geolocation**: Being able to see the location of where the mood event happened. \
+
+	**Mood Event**: A post or event that displays the user's emotions, using emoticons 
 		    with the current date and time, a required emotional state, optional reason, and optional social situation. \
 
-	mood following: Being able to allow other people to follow you(granting permission to see your mood event), or request  \
+	**Mood Following**: Being able to allow other people to follow you(granting permission to see your mood event), or request  \
 			to follow other people. 
 
-	Participants: students or staff that attend the university. \
+	**Participants**: students or staff that attend the university. \
 
 Resource: \ 
 	Map/location feature help: https://developers.google.com/maps/documentation/android-sdk/start \
