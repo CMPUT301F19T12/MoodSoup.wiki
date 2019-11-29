@@ -34,3 +34,6 @@ Follower:\
 
 Search:\
 ![](https://i.imgur.com/CVB59y6.png)
+
+Maps:\
+![](https://i.imgur.com/5eEEA5T.png)
