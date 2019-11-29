@@ -3,7 +3,7 @@ _Last Updated: 2019-11-29_
 
 **Note: All of the black bars are meant to censor personal information, whether it is location information, emails, or usernames.**
 
-=====================================================================================
+================================================================
 
 Login:\
 ![](https://i.imgur.com/YhBaQJO.png)
