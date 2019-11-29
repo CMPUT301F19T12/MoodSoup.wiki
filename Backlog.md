@@ -5,8 +5,9 @@ _As a participant, I want to add a mood event to my mood history, each event wit
 
 
 - The amount of work to do:  Have a working mood history (functionality), corresponding date and time, entered emotional state, (optional) reason, (optional) social situation. Testing.
-Login -- > main, recentEvent --> new_event  
-  Event --> getDate() and getTime() , emotional_state, reason, social_situation 
+  - Login -- > main, recentEvent --> new_event  
+  - Event --> getDate() and getTime() 
+  - emotional_state, reason, social_situation 
 
 - Complexity : Working mood history, with it's current date and time functions. Working emotional state (String). OPTIONAL reason & social situation. Successfully adding this event works with
 or without reason & social situation.
@@ -22,9 +23,8 @@ _US 01.02.01_\
 _As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view._
 
 
-- The amount of work to do: Emoticon functionality for corresponding emotional states. Color options. Available in all views. Testing.
-
-emotional_state, colors
+- The amount of work to do: Emoticon functionality for corresponding emotional states. Color options. Available in all views. Testing. 
+   - emotional_state, colors
 
 - Complexity : All emoticons must be consistent with the users' chosen color, in their view. New event must abide this rule, and any 
 existing events/history.
@@ -41,8 +41,8 @@ _As a participant, I want to view a given mood event and all its available detai
 - The amount of work to do: All mood events are saved to addtodb(event). A UI that can display a list of these events, as well as 
 more information about the event if clicked on. Testing.
 
-addtoHistory(event)
-allEvents
+   - addtoHistory(event)  
+   - allEvents
 
 - Complexity : View all information about any mood event.
 
@@ -58,7 +58,7 @@ _As a participant, I want to edit the details of a given mood event of mine._
 - The amount of work to do: Check if mood event is login users', allow changes to be made to mood event (button EDIT),
 update the cloud after saving changes. Testing. 
 
-date, time of update, emotional_state, reason, social situation. submit as new event.
+  - date, time of update, emotional_state, reason, social situation, submit as new event.
 
 - Complexity : Simple changes/update/push to db server.
 
@@ -72,7 +72,7 @@ _As a participant, I want to delete a given mood event of mine._
 - The amount of work to do: Delete button/integration into the UI - What view in the UI? Deletion of actual
 event from the login users' profile. Testing.
 
-delete Event[?] from AllEvent
+  - delete Event[?] from AllEvent
 
 - Complexity : Event deletion, update to db server. 
 
@@ -90,7 +90,7 @@ _As a participant, I want to express the reason why for a mood event using a bri
 - The amount of work to do: Reason_EditText ---> Add a reason field. Check if that field has less than 20 characters, 
 OR three words. Testing.
 
-reason, getReason()
+  - reason, getReason()
 
 - Complexity : Integrate reason into profile. Need to check the conditions are met.
 
@@ -103,7 +103,7 @@ _As a participant, I want to express the reason why for a mood event using a pho
 
 - The amount of work to do: Integrate UI functions to use data/server image from users' phone/library. Testing.
 
-reason_image
+  - reason_image
 
 - Complexity : Integrate UI functions to add a image to a mood event. File size? Image size? 
 
@@ -118,7 +118,7 @@ _As a participant, I want to specify the social situation for a mood event to be
 - The amount of work to do: Add selection event for social situation (optional) for the UI (user get's to choose 
 between the 4 option(s)). Testing.
 
-social_situation -- > alone, with one other person, with two to several people, with a crowd
+  - social_situation -- > alone, with one other person, with two to several people, with a crowd
 
 - Complexity : Make sure the user can un-choose a situation if they have pressed on one, since it's optional. 
 Update to db server. 
@@ -137,7 +137,7 @@ _As a user, I want a profile with a unique username._
 - The amount of work to do: Check username of user to all usernames' entered in the database, before login, after
 the user presses login. If not unique, let user know. Testing.
 
-username
+  - username
 
 - Complexity : Check the conditions. If not unique, let user know.
 
@@ -153,7 +153,7 @@ _As a participant, I want to view as a list my mood history, sorted by date and 
 - The amount of work to do: Sort function for date / time, in both ways. Mood history View. Add "sorting" button
 does either reverse/forward sorting depening on the amount of times pressed. (Once/Twice). Testing.
 
-self_profile-->allEvents 
+  - self_profile-->allEvents 
 
 - Complexity : Sorter functions pre-built into Java.
 
@@ -166,7 +166,7 @@ _As a participant, I want to filter my mood history list to show only mood event
 
 - The amount of work to do: Filter function for emotional state, in the Mood history view - for the unique user. Testing.
 
-emotional_state, allEvents
+  - emotional_state, allEvents
 
 - Complexity : Make a filter function. UI implementation of a filter button/integration?
 
@@ -184,7 +184,7 @@ _As a participant, I want to ask another participant to follow their most recent
 - The amount of work to do: Send notification to unique user. Accept/Decline UI integration, buttons, code. Testing.
 
 
-getFollowerReq, getFollowing, follow_requests
+  - getFollowerReq, getFollowing, follow_requests
 
 - Complexity : Mainly uses the database server to communicate with other users' for follow requests. 
 
@@ -198,7 +198,7 @@ _As a participant, I want to grant another participant permission to follow my m
 - The amount of work to do: Check if there is a follower request, accept/decline the request. If accepted, send notification
 to other user. Add UI integration. Testing.
 
-follow_requests , getFollowerReq
+  - follow_requests , getFollowerReq
 
 - Complexity : UI integraion of follow granted, display mood event if follow accepted (unlocked)
 
@@ -228,7 +228,7 @@ _As a participant, I want to optionally attach my current location to a mood eve
 
 - The amount of work to do: UI integration of current location. Ask for permission. Upload to db. Testing.
 
-location
+   - location
 
 - Complexity :  Most likely a java function to attach location. 
 
