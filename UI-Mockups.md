@@ -14,6 +14,9 @@ Register:\
 Home:\
 ![](https://i.imgur.com/a2Djxck.png)
 
+NavBar:\
+![](https://i.imgur.com/3XqmwEM.png)
+
 NewMood:\
 ![](https://i.imgur.com/lVNI8wj.png)
 
