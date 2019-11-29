@@ -1,6 +1,6 @@
 # UI Mockups
-## Version: 2.0
-## Last Updated: 2019-11-29
+_Version: 2.0_\
+_Last Updated: 2019-11-29_
 
 ![](https://i.imgur.com/YhBaQJO.png)
 ![](https://i.imgur.com/7tbmZsW.png)
