@@ -1,4 +1,3 @@
-# UI Mockups
 _Version: 2.0_\
 _Last Updated: 2019-11-29_
 
